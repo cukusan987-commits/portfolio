@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>404 — 杨晶莹 / 品牌创意策划</title>
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#0F0F0C" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png" />
+<style>
+  :root{
+    --ink:#0F0F0C; --paper:#F3F0E8; --card:#F8F6EF; --grey:#8B897F;
+    --burgundy:#6E2230; --line:rgba(243,240,232,.16);
+    --pad:clamp(20px,4vw,64px); --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    --display:'Space Grotesk','PingFang SC','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%}
+  body{background:var(--ink);color:var(--paper);font-family:var(--display);line-height:1.55;
+       -webkit-font-smoothing:antialiased;display:flex;flex-direction:column;justify-content:space-between;
+       padding:var(--pad);min-height:100%;overflow-x:hidden}
+  .top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;
+       font:500 11px/1.4 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--grey);
+       border-bottom:1px solid var(--line);padding-bottom:14px}
+  .top a{color:var(--paper);text-decoration:none}
+  .top a:hover{color:var(--burgundy)}
+  main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(16px,3vw,28px);padding:clamp(28px,6vw,72px) 0}
+  .num{font:700 clamp(64px,20vw,240px)/0.86 var(--display);letter-spacing:-.05em;color:var(--card)}
+  .kicker{font:500 10.5px var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--grey)}
+  h1{font-size:clamp(20px,3.4vw,34px);font-weight:500;letter-spacing:-.01em;max-width:22em}
+  p{color:var(--grey);font-size:clamp(13px,1.2vw,15px);max-width:36em}
+  .back{display:inline-flex;align-items:center;gap:10px;margin-top:8px;align-self:flex-start;
+        padding:13px 22px;border:1px solid var(--line);border-radius:999px;color:var(--paper);
+        text-decoration:none;font:500 11px var(--mono);letter-spacing:.18em;text-transform:uppercase;
+        transition:background .35s ease,color .35s ease,border-color .35s ease}
+  .back:hover,.back:focus-visible{background:var(--card);color:var(--ink);border-color:var(--card)}
+  .back:focus-visible{outline:2px solid var(--burgundy);outline-offset:3px}
+  footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);
+         padding-top:14px;font:400 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+</style>
+</head>
+<body>
+  <header class="top">
+    <span>杨晶莹 · Content Strategist</span>
+    <span>Shanghai · CN</span>
+  </header>
+
+  <main>
+    <span class="kicker">404 / Page not found</span>
+    <div class="num">404</div>
+    <h1>这个页面不存在，或者它本来就不对外。</h1>
+    <p>链接可能已经失效。作品本身都在首页：负责品牌、作品分类与全站 INDEX。</p>
+    <a class="back" href="/">← 返回首页</a>
+  </main>
+
+  <footer>
+    <span>Turning words into brands.</span>
+    <span>edderkop@163.com</span>
+  </footer>
+</body>
+</html>

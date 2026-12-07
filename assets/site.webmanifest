@@ -1,0 +1,16 @@
+{
+  "name": "杨晶莹 · 品牌创意策划 / 创意文案",
+  "short_name": "杨晶莹",
+  "description": "品牌语言、产品表达、营销创意与全媒体文案，从创意构思到实际落地。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0F0F0C",
+  "theme_color": "#0F0F0C",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
