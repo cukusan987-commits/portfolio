@@ -197,9 +197,10 @@
   }
 
   function heroFor(id, m) {
+    var sb = siteBrand(id);
+    if (sb && sb.detailHero) return sb.detailHero;
     m = m || brandMeta(id) || {};
     if (m.hero) return m.hero;
-    var sb = siteBrand(id);
     if (sb && sb.hero && sb.hero.kind === 'real' && sb.hero.src) return sb.hero.src;
     var ws = featuredFirst(allWorks(id));
     return ws.length ? (ws[0].coverFull || ws[0].cover) : '';

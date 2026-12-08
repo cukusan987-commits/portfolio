@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T04:12:22+0800",
+ "generatedAt": "2026-12-08T15:13:41+0800",
  "sections": {
   "redger": [
    {
@@ -304,7 +304,7 @@
    "years": "2024–2026",
    "oneLiner": "把「高端」写成画册、Fact Sheet 与门店共用的一套语言。",
    "site": "",
-   "hero": "assets/real/redger-book.webp",
+   "hero": "assets/brands/redger-hero-product.webp",
    "sections": [
     {
      "id": "brand",
@@ -549,7 +549,7 @@
    "years": "2023–2024",
    "oneLiner": "代理进口品牌中文化：品牌故事、产品手册、小红书 0→1 与体验官。",
    "site": "",
-   "hero": "assets/brands/lok-hero.webp",
+   "hero": "assets/brands/lok-hero-product.webp",
    "sections": [
     {
      "id": "brand",
@@ -690,7 +690,7 @@
        "title": "品牌手册",
        "en": "BRAND BOOK",
        "workCount": 1,
-       "imageCount": 17,
+       "imageCount": 13,
        "featured": []
       },
       {
@@ -7694,14 +7694,14 @@
    "brand": "gubesto",
    "section": "brand",
    "sub": "brand-book",
-   "title": "古北道品牌手册 · 2024 企业&团队介绍",
+   "title": "古北道品牌手册 · 企业与产品介绍",
    "cover": "assets/works/gubesto/thumb/gu-c47e9b0e-01-t.webp",
    "coverFull": "assets/works/gubesto/full/gu-c47e9b0e-01-f.webp",
    "w": 1200,
    "h": 675,
    "shape": "landscape",
    "kind": "multi",
-   "count": 17,
+   "count": 13,
    "projectId": null,
    "role": "品牌手册文字与结构",
    "link": "",
@@ -7764,38 +7764,6 @@
      "thumb": "assets/works/gubesto/thumb/gu-c47e9b0e-07-t.webp",
      "view": "assets/works/gubesto/full/gu-c47e9b0e-07-f.webp",
      "full": "assets/works/gubesto/full/gu-c47e9b0e-07-f.webp"
-    },
-    {
-     "w": 1200,
-     "h": 675,
-     "shape": "landscape",
-     "thumb": "assets/works/gubesto/thumb/gu-c47e9b0e-08-t.webp",
-     "view": "assets/works/gubesto/full/gu-c47e9b0e-08-f.webp",
-     "full": "assets/works/gubesto/full/gu-c47e9b0e-08-f.webp"
-    },
-    {
-     "w": 1200,
-     "h": 675,
-     "shape": "landscape",
-     "thumb": "assets/works/gubesto/thumb/gu-c47e9b0e-09-t.webp",
-     "view": "assets/works/gubesto/full/gu-c47e9b0e-09-f.webp",
-     "full": "assets/works/gubesto/full/gu-c47e9b0e-09-f.webp"
-    },
-    {
-     "w": 1200,
-     "h": 675,
-     "shape": "landscape",
-     "thumb": "assets/works/gubesto/thumb/gu-c47e9b0e-10-t.webp",
-     "view": "assets/works/gubesto/full/gu-c47e9b0e-10-f.webp",
-     "full": "assets/works/gubesto/full/gu-c47e9b0e-10-f.webp"
-    },
-    {
-     "w": 1200,
-     "h": 675,
-     "shape": "landscape",
-     "thumb": "assets/works/gubesto/thumb/gu-c47e9b0e-11-t.webp",
-     "view": "assets/works/gubesto/full/gu-c47e9b0e-11-f.webp",
-     "full": "assets/works/gubesto/full/gu-c47e9b0e-11-f.webp"
     },
     {
      "w": 1200,

@@ -145,12 +145,13 @@ window.BRANDS = [
     oneLiner:"品牌建设、产品内容策划与整合营销：负责品牌及产品文案与内容策划，覆盖新品上市、新店开业、线上线下传播与项目推进。",
     site:{label:"官方网站",url:""},
     hero:{src:"assets/real/redger-book.webp",kind:"real",caption:""},
-    cardCover:"assets/covers/v5/logo-redger.webp",
+    cardCover:"assets/covers/v5/logo-redger-clean.webp",
+    detailHero:"assets/brands/redger-hero-product.webp",
     v2:{ /* t29 V2-2 红鸟品牌页样板：概述与工作范围（真实交付范围，不夸大不弱化） */
       overview:"我负责红鳥瑰丽（高端牛乳饮品品牌）的品牌及产品文案与内容策划（2024–2026）：品牌建设、产品内容策划与整合营销，从新品上市到新店开业、线上线下传播的项目推进。",
       scope:[
-        {no:"01",title:"品牌建设",items:["品牌命名与命名阐释","品牌主张与价值观","品牌故事","27 页品牌画册文案","官网文字"]},
-        {no:"02",title:"产品内容策划",items:["产品命名与卖点提炼","产品 Fact Sheet","菜单与产品语言","外卖与小程序产品描述"]},
+        {no:"01",title:"品牌建设",items:["品牌命名与命名阐释","品牌主张与价值观","品牌故事","品牌手册及画册文案","官网文字"]},
+        {no:"02",title:"产品内容策划",items:["产品命名与卖点提炼","产品信息资料撰写","菜单与产品语言","外卖与小程序产品描述"]},
         {no:"03",title:"营销传播",items:["新品上市传播","新店开业传播","节日与节气 Campaign","公众号与小红书内容","线下海报与门店物料文案"]},
         {no:"04",title:"项目执行与推进",items:["内容排期与多渠道上线","跨部门协作（视觉 / 研发 / 营运）","活动机制与规则落地","门店物料核验"]}
       ]
@@ -171,6 +172,7 @@ window.BRANDS = [
     site:{label:"官方网站",url:"https://www.tigers-road.com/"},
     hero:{src:"assets/brands/humendao-hero.webp",kind:"real",caption:""},
     cardCover:"assets/covers/v5/logo-humendao.webp",
+    detailHero:"assets/covers/v5/humendao-hover.webp",
     v2:{ /* t46：虎门道按红鸟基准重构——概述与工作范围（真实交付范围） */
       overview:"虎門道是高端铜锅涮肉品牌（2024–2026）。我负责品牌筹备期内容建设与全渠道创意文案：品牌手册与官网文案、品牌宣传与 TVC 文案、新店开业与节日节点营销、线上线下传播、活动策划与推进。",
       scope:[
@@ -196,6 +198,7 @@ window.BRANDS = [
     site:{label:"官方网站",url:"https://www.gubesto.com/",image:"assets/brands/gubesto-site.webp"},
     hero:{src:"assets/brands/gubesto-hero.webp",kind:"real",caption:""},
     cardCover:"assets/covers/v5/logo-gubesto.webp",
+    detailHero:"assets/brands/gubesto-hero.webp",
     v2:{ /* t48：古北道同步红鸟基准（siteCard:true = 官网卡进线上「其他渠道」） */
       overview:"古北道是 ToB 乳制品原料品牌（2024–2026）。我负责品牌初期的产品命名与内容策划：品牌语言、官网内容、产品介绍与线上传播，让官网、销售与门店共用同一套产品口径。",
       intro:[
@@ -225,6 +228,7 @@ window.BRANDS = [
     site:{label:"官方网站",url:""},
     hero:{src:"assets/social/oso-polar/wx-01.webp",kind:"real",caption:"白熊巴利 产品视觉"},
     cardCover:"assets/covers/v5/logo-oso.webp",
+    detailHero:"assets/covers/v5/oso-polar-card.webp",
     v2:{ /* t48：白熊巴利同步红鸟基准 */
       overview:"白熊巴利是现制饮品品牌（2025）。我负责新品上市的卖点与内容策划：卖点提炼、产品命名、产品描述、KV 文案与传播内容。",
       scope:[
@@ -248,6 +252,7 @@ window.BRANDS = [
     site:{label:"官方网站",url:""},
     hero:{src:"assets/brands/lok-hero.webp",kind:"real",caption:""},
     cardCover:"assets/covers/v5/logo-lok.webp",
+    detailHero:"assets/brands/lok-hero-product.webp",
     cases:["xiaohongshu"],
     intro:{
       what:"LOK 是代理进口食品品牌（2023–2024）。",
@@ -255,7 +260,7 @@ window.BRANDS = [
       boundary:"个人交付：品牌故事、产品手册、电商内容与小红书账号运营；团队完成：设计与拍摄。"
     },
     channels:{online:[{key:"xhs",label:"小红书"},{key:"platform",label:"电商内容"}],offline:[{key:"expo",label:"展会与活动"}],marketing:[{key:"launch",label:"新品传播"},{key:"festival",label:"节庆内容"}]},
-        profile:{"name":"LOK","title":"LOK 内容运营作品集","subtitle":"哥伦比亚黑巧 · 内容运营","eyebrow":"BRAND WORK / 图文作品","headline":"从品牌故事到进博会展台","tagline":"LOK 哥伦比亚黑巧内容运营作品","blurb":["以品牌故事、产品手册、小红书、电商与线下展会，呈现从 0 到 1 的内容运营。"],"footnote":"哥伦比亚黑巧 · 内容运营 · 2023–2024","hero":{"src":"assets/brands/lok-hero.webp","caption":""},"hideDuty":true,"hideArchive":true,"pdfGrid":true,"anchors":{"top":"lok-top"},"toc":[{"id":"lok-story","no":"01","label":"品牌故事"},{"id":"lok-handbook","no":"02","label":"品牌与产品手册"},{"id":"lok-xhs","no":"03","label":"小红书"},{"id":"lok-launch","no":"04","label":"新品发布"},{"id":"lok-ecommerce","no":"05","label":"电商营销"},{"id":"lok-gift","no":"06","label":"礼盒营销"},{"id":"lok-expo","no":"07","label":"进博会展台"}],"chapters":[{"no":"01","id":"story","sectionId":"lok-story","name":"品牌故事","en":"BRAND STORY","intro":"面对新进入国内市场的品牌，LOK 需要一套能留下记忆点的品牌故事。","items":[{"label":"以不凡成就不凡","desc":"从哥伦比亚可可历史与品牌理念出发，建立「以不凡成就不凡」的故事主线。","image":"assets/pdf/lok/page-05.webp","caption":"品牌故事策划"}]},{"no":"02","id":"handbook","sectionId":"lok-handbook","name":"品牌与产品手册","en":"BRAND & PRODUCT HANDBOOK","intro":"把品牌信息、产品卖点与使用场景整理成可复用的品牌与产品手册。","items":[{"label":"品牌营销手册文案","desc":"覆盖品牌定位、产品卖点、渠道与营销闭环的手册文字。","image":"assets/pdf/lok/page-06.webp","caption":"品牌/产品手册"},{"label":"产品手册","desc":"以原料、工艺与口感为轴，建立产品系列的图文表达。","image":"assets/pdf/lok/page-07.webp","caption":"产品手册"},{"label":"产品卖点梳理","desc":"用一张图梳理巧克力、亲子与伴手礼产品系列的卖点与场景。","image":"assets/pdf/lok/page-08.webp","caption":"产品卖点梳理"}]},{"no":"03","id":"xhs","sectionId":"lok-xhs","name":"小红书","en":"XIAOHONGSHU","intro":"在小红书从账号定位、内容节奏到体验官招募，搭起品牌与用户的沟通。","items":[{"label":"账号运营与数据","desc":"以目标人群和节日热点组织图文笔记。","image":"assets/works/lok/public/full/lk-xhs-01-f.webp","caption":"小红书账号运营"},{"label":"体验官招募 / KOC 种草","desc":"通过体验官招募、KOC 派样与互动抽奖，持续沉淀品牌长尾内容。","image":"assets/pdf/lok/page-10.webp","caption":"用户互动策划"}]},{"no":"04","id":"launch","sectionId":"lok-launch","name":"新品发布","en":"NEW PRODUCT LAUNCH","intro":"2024 年新品以橙子柠檬黑巧和蜂蜜黑巧切入，用海报与新年方案讲清风味。","items":[{"label":"橙子柠檬 / 蜂蜜黑巧","desc":"完成两款新品卖点梳理、上市海报与新年营销方案。","image":"assets/works/lok/public/full/lk-launch-01-f.webp","caption":"新品发布"}]},{"no":"05","id":"ecommerce","sectionId":"lok-ecommerce","name":"电商营销","en":"ECOMMERCE","intro":"围绕详情页、评价与团长分发，整理电商端的卖点与内容。","items":[{"label":"详情页优化","desc":"提炼产品卖点、整理图片说明与用户评价文案。","image":"assets/pdf/lok/page-14.webp","caption":"详情页优化"},{"label":"快团团团长分发","desc":"以团长内容与团购机制，把新品推到社群与私域。","image":"assets/pdf/lok/page-15.webp","caption":"快团团团长分发"},{"label":"春日系列内容","desc":"以「Good Morning」系列海报配合春季上新与电商节奏。","image":"assets/pdf/lok/page-16.webp","caption":"春日系列海报"}]},{"no":"06","id":"gift","sectionId":"lok-gift","name":"礼盒营销","en":"GIFT BOX","intro":"针对新年与礼赠场景，用腰封文案、礼盒内容与传播话术讲清礼赠理由。","items":[{"label":"新年礼盒腰封","desc":"完成新年礼盒腰封文案、礼赠场景表达与配套文案。","image":"assets/pdf/lok/page-17.webp","caption":"新年礼盒"},{"label":"悦享心意礼盒","desc":"梳理礼盒内容物、目标受众与上线前营销策略。","image":"assets/pdf/lok/page-18.webp","caption":"悦享心意礼盒"}]},{"no":"07","id":"expo","sectionId":"lok-expo","name":"进博会展台","en":"CIIE BOOTH","intro":"从展台物料到发布会、签约、沙龙与试吃，完整参与进博会线下执行。","items":[{"label":"进博会展台与活动","desc":"规划展台物料、发布会、签约、沙龙与试吃等现场内容。","image":"assets/works/lok/public/full/lk-expo-01-f.webp","caption":"展台与活动"},{"label":"媒体传播与签约","desc":"参与媒体传播与品牌签约活动的内容撰写与现场执行。","image":"assets/pdf/lok/page-20.webp","caption":"传播与签约"}]}],
+        profile:{"name":"LOK","title":"LOK 内容运营作品集","subtitle":"哥伦比亚黑巧 · 内容运营","eyebrow":"BRAND WORK / 图文作品","headline":"从品牌故事到进博会展台","tagline":"LOK 哥伦比亚黑巧内容运营作品","blurb":["以品牌故事、产品手册、小红书、电商与线下展会，呈现从 0 到 1 的内容运营。"],"footnote":"哥伦比亚黑巧 · 内容运营 · 2023–2024","hero":{"src":"assets/brands/lok-hero-product.webp","caption":""},"hideDuty":true,"hideArchive":true,"pdfGrid":true,"anchors":{"top":"lok-top"},"toc":[{"id":"lok-story","no":"01","label":"品牌故事"},{"id":"lok-handbook","no":"02","label":"品牌与产品手册"},{"id":"lok-xhs","no":"03","label":"小红书"},{"id":"lok-launch","no":"04","label":"新品发布"},{"id":"lok-ecommerce","no":"05","label":"电商营销"},{"id":"lok-gift","no":"06","label":"礼盒营销"},{"id":"lok-expo","no":"07","label":"进博会展台"}],"chapters":[{"no":"01","id":"story","sectionId":"lok-story","name":"品牌故事","en":"BRAND STORY","intro":"面对新进入国内市场的品牌，LOK 需要一套能留下记忆点的品牌故事。","items":[{"label":"以不凡成就不凡","desc":"从哥伦比亚可可历史与品牌理念出发，建立「以不凡成就不凡」的故事主线。","image":"assets/pdf/lok/page-05.webp","caption":"品牌故事策划"}]},{"no":"02","id":"handbook","sectionId":"lok-handbook","name":"品牌与产品手册","en":"BRAND & PRODUCT HANDBOOK","intro":"把品牌信息、产品卖点与使用场景整理成可复用的品牌与产品手册。","items":[{"label":"品牌营销手册文案","desc":"覆盖品牌定位、产品卖点、渠道与营销闭环的手册文字。","image":"assets/pdf/lok/page-06.webp","caption":"品牌/产品手册"},{"label":"产品手册","desc":"以原料、工艺与口感为轴，建立产品系列的图文表达。","image":"assets/pdf/lok/page-07.webp","caption":"产品手册"},{"label":"产品卖点梳理","desc":"用一张图梳理巧克力、亲子与伴手礼产品系列的卖点与场景。","image":"assets/pdf/lok/page-08.webp","caption":"产品卖点梳理"}]},{"no":"03","id":"xhs","sectionId":"lok-xhs","name":"小红书","en":"XIAOHONGSHU","intro":"在小红书从账号定位、内容节奏到体验官招募，搭起品牌与用户的沟通。","items":[{"label":"账号运营与数据","desc":"以目标人群和节日热点组织图文笔记。","image":"assets/works/lok/public/full/lk-xhs-01-f.webp","caption":"小红书账号运营"},{"label":"体验官招募 / KOC 种草","desc":"通过体验官招募、KOC 派样与互动抽奖，持续沉淀品牌长尾内容。","image":"assets/pdf/lok/page-10.webp","caption":"用户互动策划"}]},{"no":"04","id":"launch","sectionId":"lok-launch","name":"新品发布","en":"NEW PRODUCT LAUNCH","intro":"2024 年新品以橙子柠檬黑巧和蜂蜜黑巧切入，用海报与新年方案讲清风味。","items":[{"label":"橙子柠檬 / 蜂蜜黑巧","desc":"完成两款新品卖点梳理、上市海报与新年营销方案。","image":"assets/works/lok/public/full/lk-launch-01-f.webp","caption":"新品发布"}]},{"no":"05","id":"ecommerce","sectionId":"lok-ecommerce","name":"电商营销","en":"ECOMMERCE","intro":"围绕详情页、评价与团长分发，整理电商端的卖点与内容。","items":[{"label":"详情页优化","desc":"提炼产品卖点、整理图片说明与用户评价文案。","image":"assets/pdf/lok/page-14.webp","caption":"详情页优化"},{"label":"快团团团长分发","desc":"以团长内容与团购机制，把新品推到社群与私域。","image":"assets/pdf/lok/page-15.webp","caption":"快团团团长分发"},{"label":"春日系列内容","desc":"以「Good Morning」系列海报配合春季上新与电商节奏。","image":"assets/pdf/lok/page-16.webp","caption":"春日系列海报"}]},{"no":"06","id":"gift","sectionId":"lok-gift","name":"礼盒营销","en":"GIFT BOX","intro":"针对新年与礼赠场景，用腰封文案、礼盒内容与传播话术讲清礼赠理由。","items":[{"label":"新年礼盒腰封","desc":"完成新年礼盒腰封文案、礼赠场景表达与配套文案。","image":"assets/pdf/lok/page-17.webp","caption":"新年礼盒"},{"label":"悦享心意礼盒","desc":"梳理礼盒内容物、目标受众与上线前营销策略。","image":"assets/pdf/lok/page-18.webp","caption":"悦享心意礼盒"}]},{"no":"07","id":"expo","sectionId":"lok-expo","name":"进博会展台","en":"CIIE BOOTH","intro":"从展台物料到发布会、签约、沙龙与试吃，完整参与进博会线下执行。","items":[{"label":"进博会展台与活动","desc":"规划展台物料、发布会、签约、沙龙与试吃等现场内容。","image":"assets/works/lok/public/full/lk-expo-01-f.webp","caption":"展台与活动"},{"label":"媒体传播与签约","desc":"参与媒体传播与品牌签约活动的内容撰写与现场执行。","image":"assets/pdf/lok/page-20.webp","caption":"传播与签约"}]}],
     },
   },
   {
@@ -284,7 +289,7 @@ window.BRANDS = [
       brandMatrix:["百草味","隅田川","九阳","美的","苏泊尔","海尔","林内"],
       scope:[
         {no:"01",title:"内容策略",items:["Brief 拆解","产品卖点提炼"]},
-        {no:"02",title:"多平台策划",items:["选题与发布节奏","内容 IP"]},
+        {no:"02",title:"电商与多平台内容策划",items:["电商视频脚本策划","商品卖点与场景化表达","图文内容策划","内容 IP 与选题规划","多平台内容适配"]},
         {no:"03",title:"审核质控",items:["选题与审核标准"]},
         {no:"04",title:"项目统筹",items:["跨部门协同","复盘"]}
       ]
